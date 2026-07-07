@@ -1,0 +1,9 @@
+{
+  "name": "old-mark-shop",
+  "version": "1.0.0",
+  "description": "Old Mark marketplace with AI assistance and anti-scam verification",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

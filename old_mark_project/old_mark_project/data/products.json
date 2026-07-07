@@ -1,0 +1,122 @@
+[
+  {
+    "id": "sample-1",
+    "sellerId": "admin-1",
+    "sellerName": "Admin Old Mark",
+    "name": "Tai nghe Sony MDR-7506",
+    "price": 1800000,
+    "description": "Tai nghe studio đã qua sử dụng, âm thanh rõ nét, điều kiện tốt.",
+    "category": "Âm thanh",
+    "condition": "Đẹp",
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=900&q=80",
+    "createdAt": 1783411422365
+  },
+  {
+    "id": "sample-2",
+    "sellerId": "admin-1",
+    "sellerName": "Admin Old Mark",
+    "name": "Máy ảnh Canon EOS 600D",
+    "price": 6500000,
+    "description": "Máy ảnh nhập khẩu, khung máy đẹp, pin khỏe, sạc đầy.",
+    "category": "Máy ảnh",
+    "condition": "Tốt",
+    "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=900&q=80",
+    "createdAt": 1783411422367
+  },
+  {
+    "id": "sample-3",
+    "sellerId": "admin-1",
+    "sellerName": "Admin Old Mark",
+    "name": "Áo khoác da thật",
+    "price": 950000,
+    "description": "Áo khoác thời trang, còn mới, thích hợp đi chơi và đi làm.",
+    "category": "Thời trang",
+    "condition": "Mới",
+    "image": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=900&q=80",
+    "createdAt": 1783411422368
+  },
+  {
+    "id": "sample-4",
+    "sellerId": "admin-1",
+    "sellerName": "Admin Old Mark",
+    "name": "Laptop Dell Inspiron 15",
+    "price": 9800000,
+    "description": "Laptop dùng ổn định cho học tập và văn phòng.",
+    "category": "Laptop",
+    "condition": "Rất tốt",
+    "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=900&q=80",
+    "createdAt": 1783411422369
+  },
+  {
+    "id": "sample-5",
+    "sellerId": "admin-1",
+    "sellerName": "Admin Old Mark",
+    "name": "Bàn phím cơ Keychron K2",
+    "price": 1450000,
+    "description": "Bàn phím cơ nhẹ, phù hợp lập trình và chơi game.",
+    "category": "Phụ kiện",
+    "condition": "Tốt",
+    "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=900&q=80",
+    "createdAt": 1783411422370
+  },
+  {
+    "id": "sample-6",
+    "sellerId": "admin-1",
+    "sellerName": "Admin Old Mark",
+    "name": "Điện thoại iPhone 11",
+    "price": 8200000,
+    "description": "Điện thoại còn pin tốt, màn hình đẹp, đã vệ sinh.",
+    "category": "Điện thoại",
+    "condition": "Tốt",
+    "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=900&q=80",
+    "createdAt": 1783411422371
+  },
+  {
+    "id": "sample-7",
+    "sellerId": "admin-1",
+    "sellerName": "Admin Old Mark",
+    "name": "Loa Bluetooth JBL Go 3",
+    "price": 700000,
+    "description": "Loa nhỏ gọn, âm bass tốt, pin bền.",
+    "category": "Âm thanh",
+    "condition": "Tốt",
+    "image": "https://images.unsplash.com/photo-1546435770-a3e426bf472b?auto=format&fit=crop&w=900&q=80",
+    "createdAt": 1783411422372
+  },
+  {
+    "id": "sample-8",
+    "sellerId": "admin-1",
+    "sellerName": "Admin Old Mark",
+    "name": "Túi xách nữ Gucci",
+    "price": 2100000,
+    "description": "Túi xách đẹp, chất liệu tốt, có thể sử dụng lâu dài.",
+    "category": "Thời trang",
+    "condition": "Đẹp",
+    "image": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=900&q=80",
+    "createdAt": 1783411422373
+  },
+  {
+    "id": "sample-9",
+    "sellerId": "admin-1",
+    "sellerName": "Admin Old Mark",
+    "name": "Xe đạp thể thao",
+    "price": 1500000,
+    "description": "Xe đạp sử dụng ít, khung chắc, bánh mịn.",
+    "category": "Xe cộ",
+    "condition": "Rất tốt",
+    "image": "https://images.unsplash.com/photo-1507035895480-2b3156c31fc8?auto=format&fit=crop&w=900&q=80",
+    "createdAt": 1783411422374
+  },
+  {
+    "id": "sample-10",
+    "sellerId": "admin-1",
+    "sellerName": "Admin Old Mark",
+    "name": "Màn hình máy tính 24 inch",
+    "price": 2800000,
+    "description": "Màn hình sắc nét, hỗ trợ HDMI, phù hợp làm việc và giải trí.",
+    "category": "Phụ kiện",
+    "condition": "Tốt",
+    "image": "https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=900&q=80",
+    "createdAt": 1783411422375
+  }
+]

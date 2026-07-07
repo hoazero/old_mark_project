@@ -1,0 +1,28 @@
+[
+  {
+    "id": "admin-1",
+    "name": "Admin Old Mark",
+    "email": "admin@oldmark.com",
+    "password": "admin123",
+    "role": "admin",
+    "balance": 10000,
+    "verified": true,
+    "verification": {
+      "step": 3,
+      "status": "approved"
+    }
+  },
+  {
+    "id": "u-1783410945984",
+    "name": "hòa",
+    "email": "hoadzhkb@gmail.com",
+    "password": "nxh2007h",
+    "role": "user",
+    "balance": 0,
+    "verified": false,
+    "verification": {
+      "step": 0,
+      "status": "not-started"
+    }
+  }
+]
