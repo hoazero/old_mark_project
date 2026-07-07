@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Old Mark | Marketplace Cũ</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="topbar">
+        <div class="brand">
+          <span class="brand-mark">OM</span>
+          <div>
+            <h1>Old Mark</h1>
+            <p>Thế giới đồ cũ an toàn, đẹp và đáng tin</p>
+          </div>
+        </div>
+        <div class="topbar-actions">
+          <input id="searchInput" class="search-input" placeholder="Tìm sản phẩm theo tên..." />
+          <button id="cartBtn" class="secondary-btn">Giỏ hàng <span id="cartCount">0</span></button>
+          <div id="userBadge" class="user-badge hidden">
+            <img id="headerAvatar" class="avatar-small" alt="avatar" />
+            <span id="headerUserName">Tài khoản</span>
+          </div>
+          <button id="showLoginBtn" class="secondary-btn">Đăng nhập</button>
+          <button id="logoutBtn" class="ghost-btn hidden">Đăng xuất</button>
+        </div>
+      </header>
+
+      <section class="hero card">
+        <div>
+          <p class="eyebrow">AI hỗ trợ tìm sản phẩm • chống scam • thanh toán minh bạch</p>
+          <h2>Chợ đồ cũ thu hút người mua và người bán thật sự</h2>
+          <p>
+            Old Mark giúp bạn mua bán sản phẩm cũ an toàn hơn với xác minh danh tính, AI gợi ý và ví nạp tiền tích hợp.
+          </p>
+          <div class="hero-actions">
+            <button id="browseBtn" class="primary-btn">Xem sản phẩm</button>
+            <button id="showRegisterBtn" class="secondary-btn">Tạo tài khoản</button>
+          </div>
+        </div>
+        <div class="hero-panel">
+          <div class="mini-stat">
+            <strong id="statUsers">0</strong>
+            <span>người dùng</span>
+          </div>
+          <div class="mini-stat">
+            <strong id="statProducts">0</strong>
+            <span>sản phẩm</span>
+          </div>
+          <div class="mini-stat">
+            <strong id="statVerified">0</strong>
+            <span>đã xác minh</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="authSection" class="card auth-section">
+        <div class="auth-panel">
+          <h3>Đăng nhập</h3>
+          <form id="loginForm" class="stacked-form">
+            <input type="email" id="loginEmail" placeholder="Email" required />
+            <input type="password" id="loginPassword" placeholder="Mật khẩu" required />
+            <button type="submit" class="primary-btn">Đăng nhập</button>
+          </form>
+        </div>
+        <div class="auth-panel">
+          <h3>Đăng ký</h3>
+          <form id="registerForm" class="stacked-form">
+            <input type="text" id="registerName" placeholder="Tên của bạn" required />
+            <input type="email" id="registerEmail" placeholder="Email" required />
+            <input type="password" id="registerPassword" placeholder="Mật khẩu" required />
+            <input type="url" id="registerAvatar" placeholder="Link ảnh đại diện (tùy chọn)" />
+            <button type="submit" class="secondary-btn">Tạo tài khoản</button>
+          </form>
+        </div>
+      </section>
+
+      <section id="dashboardSection" class="hidden">
+        <div class="dashboard-nav card">
+          <button class="nav-chip active" data-view="marketplace">Cửa hàng</button>
+          <button class="nav-chip" data-view="my-listings">Sản phẩm của tôi</button>
+          <button class="nav-chip" data-view="wallet">Ví & thanh toán</button>
+          <button class="nav-chip" data-view="verification">Xác minh danh tính</button>
+          <button id="adminNavBtn" class="nav-chip hidden" data-view="admin">Admin</button>
+        </div>
+
+        <div id="marketplaceView" class="view-panel">
+          <div class="section-heading">
+            <h3>Danh sách sản phẩm</h3>
+            <button id="openCreateBtn" class="primary-btn">Đăng sản phẩm mới</button>
+          </div>
+          <div id="marketplaceGrid" class="product-grid"></div>
+        </div>
+
+        <div id="myListingsView" class="view-panel hidden">
+          <div class="section-heading">
+            <h3>Sản phẩm bạn đã đăng</h3>
+          </div>
+          <div id="myListingsGrid" class="product-grid"></div>
+        </div>
+
+        <div id="walletView" class="view-panel hidden">
+          <div class="card inner-card profile-card">
+            <div class="profile-summary">
+              <img id="profileAvatar" class="avatar-large" alt="avatar" />
+              <div>
+                <h3>Hồ sơ của bạn</h3>
+                <p id="profileName">Tên tài khoản</p>
+                <p id="profileEmail">Email</p>
+              </div>
+            </div>
+            <div class="wallet-balance-row">
+              <div>
+                <span class="eyebrow">Số dư hiện tại</span>
+                <p class="wallet-balance" id="walletBalance">0đ</p>
+              </div>
+              <form id="profileForm" class="stacked-form compact-form">
+                <input type="url" id="avatarInput" placeholder="Đổi ảnh đại diện" />
+                <button type="submit" class="secondary-btn">Cập nhật ảnh</button>
+              </form>
+            </div>
+            <form id="changePasswordForm" class="stacked-form compact-form">
+              <input type="password" id="currentPassword" placeholder="Mật khẩu hiện tại" required />
+              <input type="password" id="newPassword" placeholder="Mật khẩu mới" required />
+              <input type="password" id="confirmPassword" placeholder="Nhập lại mật khẩu mới" required />
+              <button type="submit" class="primary-btn">Đổi mật khẩu</button>
+            </form>
+          </div>
+          <div class="wallet-grid">
+            <div class="card inner-card">
+              <h3>Nạp tiền vào tài khoản</h3>
+              <form id="depositForm" class="stacked-form">
+                <input type="number" id="depositAmount" placeholder="Số tiền nạp" min="10000" required />
+                <select id="depositMethod">
+                  <option>Bank transfer</option>
+                  <option>MoMo</option>
+                  <option>VNPay</option>
+                </select>
+                <button type="submit" class="primary-btn">Gửi yêu cầu nạp tiền</button>
+              </form>
+            </div>
+            <div class="card inner-card">
+              <h3>Lịch sử nạp tiền</h3>
+              <div id="depositHistory" class="history-list"></div>
+            </div>
+          </div>
+        </div>
+
+        <div id="verificationView" class="view-panel hidden">
+          <div class="card inner-card">
+            <h3>Bước xác minh danh tính</h3>
+            <p>Những bước này giúp Old Mark giảm rủi ro lừa đảo và bảo vệ người mua, người bán.</p>
+            <ol class="steps-list">
+              <li>Điền họ tên và số CMND/CCCD.</li>
+              <li>Nhập số điện thoại chính chủ.</li>
+              <li>Admin duyệt và kích hoạt tài khoản bảo mật.</li>
+            </ol>
+            <form id="verifyForm" class="stacked-form">
+              <input type="text" id="verifyName" placeholder="Họ tên" required />
+              <input type="text" id="verifyId" placeholder="CMND/CCCD" required />
+              <input type="text" id="verifyPhone" placeholder="SĐT" required />
+              <input type="text" id="verifyAddress" placeholder="Địa chỉ" required />
+              <button type="submit" class="secondary-btn">Gửi xác minh</button>
+            </form>
+            <div id="verificationStatus" class="status-pill"></div>
+          </div>
+        </div>
+
+        <div id="adminView" class="view-panel hidden">
+          <div class="card inner-card">
+            <h3>Bảng điều khiển Admin</h3>
+            <div class="stats-grid">
+              <div class="mini-stat"><strong id="adminUsers">0</strong><span>người dùng</span></div>
+              <div class="mini-stat"><strong id="adminProducts">0</strong><span>sản phẩm</span></div>
+              <div class="mini-stat"><strong id="adminPending">0</strong><span>nạp chờ duyệt</span></div>
+            </div>
+            <div class="admin-grid">
+              <div>
+                <h4>Quản lý người dùng</h4>
+                <div id="adminUsersList" class="history-list"></div>
+              </div>
+              <div>
+                <h4>Yêu cầu nạp tiền</h4>
+                <div id="adminDeposits" class="history-list"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="aiSection" class="card ai-section">
+        <div class="section-heading">
+          <h3>AI hỗ trợ tìm sản phẩm</h3>
+        </div>
+        <div class="ai-box">
+          <input id="aiInput" placeholder="Ví dụ: tai nghe, áo khoác, máy ảnh..." />
+          <button id="aiBtn" class="primary-btn">Nhờ AI gợi ý</button>
+        </div>
+        <div id="aiResults" class="product-grid"></div>
+      </section>
+    </div>
+
+    <div id="productModal" class="modal hidden">
+      <div class="modal-content">
+        <button id="closeModalBtn" class="ghost-btn">Đóng</button>
+        <div id="modalBody"></div>
+      </div>
+    </div>
+
+    <div id="createModal" class="modal hidden">
+      <div class="modal-content">
+        <button id="closeCreateModalBtn" class="ghost-btn">Đóng</button>
+        <h3>Đăng sản phẩm mới</h3>
+        <form id="createProductForm" class="stacked-form">
+          <input type="text" id="productName" placeholder="Tên sản phẩm" required />
+          <input type="number" id="productPrice" placeholder="Giá bán" required />
+          <input type="text" id="productCategory" placeholder="Danh mục" required />
+          <input type="text" id="productCondition" placeholder="Tình trạng" required />
+          <textarea id="productDescription" placeholder="Mô tả sản phẩm" required></textarea>
+          <input type="url" id="productImage" placeholder="Link ảnh" />
+          <button type="submit" class="primary-btn">Đăng bán</button>
+        </form>
+      </div>
+    </div>
+
+    <div id="cartModal" class="modal hidden">
+      <div class="modal-content">
+        <div class="section-heading">
+          <h3>Giỏ hàng của bạn</h3>
+          <button id="closeCartModalBtn" class="ghost-btn">Đóng</button>
+        </div>
+        <div id="cartItems" class="history-list"></div>
+        <div class="cart-summary">
+          <strong id="cartTotal">Tổng: 0đ</strong>
+          <div class="product-actions">
+            <button id="clearCartBtn" class="ghost-btn">Xóa tất cả</button>
+            <button id="checkoutCartBtn" class="primary-btn">Thanh toán</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
